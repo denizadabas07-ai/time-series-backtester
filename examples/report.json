@@ -1,0 +1,167 @@
+{
+  "folds": 4,
+  "per_horizon": {
+    "naive": [
+      {
+        "horizon": 1,
+        "observations": 4,
+        "mae": 8.5,
+        "wape": 0.2378
+      },
+      {
+        "horizon": 2,
+        "observations": 4,
+        "mae": 13.75,
+        "wape": 0.4104
+      },
+      {
+        "horizon": 3,
+        "observations": 4,
+        "mae": 18.25,
+        "wape": 0.4506
+      }
+    ],
+    "moving_mean": [
+      {
+        "horizon": 1,
+        "observations": 4,
+        "mae": 8.0357,
+        "wape": 0.2248
+      },
+      {
+        "horizon": 2,
+        "observations": 4,
+        "mae": 5.2857,
+        "wape": 0.1578
+      },
+      {
+        "horizon": 3,
+        "observations": 4,
+        "mae": 8.0714,
+        "wape": 0.1993
+      }
+    ],
+    "seasonal_naive": [
+      {
+        "horizon": 1,
+        "observations": 4,
+        "mae": 2.25,
+        "wape": 0.0629
+      },
+      {
+        "horizon": 2,
+        "observations": 4,
+        "mae": 2.5,
+        "wape": 0.0746
+      },
+      {
+        "horizon": 3,
+        "observations": 4,
+        "mae": 2.5,
+        "wape": 0.0617
+      }
+    ]
+  },
+  "origins": [
+    {
+      "trained_through": "2026-10-14",
+      "actual": [
+        27,
+        30,
+        32
+      ],
+      "predictions": {
+        "naive": [
+          50,
+          50,
+          50
+        ],
+        "moving_mean": [
+          39.714285714285715,
+          39.714285714285715,
+          39.714285714285715
+        ],
+        "seasonal_naive": [
+          29,
+          32,
+          34
+        ]
+      }
+    },
+    {
+      "trained_through": "2026-10-17",
+      "actual": [
+        33,
+        38,
+        56
+      ],
+      "predictions": {
+        "naive": [
+          32,
+          32,
+          32
+        ],
+        "moving_mean": [
+          38.857142857142854,
+          38.857142857142854,
+          38.857142857142854
+        ],
+        "seasonal_naive": [
+          35,
+          40,
+          58
+        ]
+      }
+    },
+    {
+      "trained_through": "2026-10-20",
+      "actual": [
+        48,
+        30,
+        33
+      ],
+      "predictions": {
+        "naive": [
+          56,
+          56,
+          56
+        ],
+        "moving_mean": [
+          38,
+          38,
+          38
+        ],
+        "seasonal_naive": [
+          50,
+          27,
+          30
+        ]
+      }
+    },
+    {
+      "trained_through": "2026-10-23",
+      "actual": [
+        35,
+        36,
+        41
+      ],
+      "predictions": {
+        "naive": [
+          33,
+          33,
+          33
+        ],
+        "moving_mean": [
+          38.57142857142857,
+          38.57142857142857,
+          38.57142857142857
+        ],
+        "seasonal_naive": [
+          32,
+          33,
+          38
+        ]
+      }
+    }
+  ]
+}
